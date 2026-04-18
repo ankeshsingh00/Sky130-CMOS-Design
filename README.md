@@ -487,7 +487,7 @@ git clone https://github.com/kunalg123/sky130CircuitDesignWorkshop.git
 
 ---
 
-![Clone Repo](images/y19.png)
+![Clone Repo](images/y19.PNG)
 
 ---
 

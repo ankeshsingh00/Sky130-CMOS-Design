@@ -495,7 +495,7 @@ Inside the repository:
 
 - sky130_fd_pr → models and libraries  
 
-![Folder](images/y20.png)
+![Folder](images/y20.PNG)
 
 ---
 
@@ -504,7 +504,7 @@ Inside "cells":
 - nfet  
 - pfet  
 
-![Cells](images/y21.png)
+![Cells](images/y21.PNG)
 
 ---
 
@@ -512,39 +512,39 @@ Inside nfet:
 
 - Different process corners  
 
-![Corners](images/y22.png)
+![Corners](images/y22.PNG)
 
-![Libraries](images/y23.png)
+![Libraries](images/y23.PNG)
 
 ---
 
 All technology parameters are defined here:
 
-![Params](images/y24.png)
+![Params](images/y24.PNG)
 
-![More Params](images/y25.png)
+![More Params](images/y25.PNG)
 
 ---
 
 Choose appropriate W and L values:
 
-![W L](images/y26.png)
+![W L](images/y26.PNG)
 
 ---
 
 Go to models → lib.spice:
 
-![Lib](images/y27.png)
+![Lib](images/y27.PNG)
 
-![Corner Files](images/y28.png)
+![Corner Files](images/y28.PNG)
 
 ---
 
 Now open design → day1:
 
-![Design File](images/y29.png)
+![Design File](images/y29.PNG)
 
-![Sweep Setup](images/y30.png)
+![Sweep Setup](images/y30.PNG)
 
 ---
 
@@ -557,11 +557,11 @@ Simulation setup:
 
 Run simulation:
 
-![Run](images/y31.png)
+![Run](images/y31.PNG)
 
-![Plot](images/y32.png)
+![Plot](images/y32.PNG)
 
-![Result](images/y33.png)
+![Result](images/y33.PNG)
 
 ---
 
@@ -575,7 +575,7 @@ Output:
 
 Click on graph to get exact values:
 
-![Cursor](images/y35.png)
+![Cursor](images/y35.PNG)
 ### L5: SPICE Lab with Sky130 Models
 
 Inside the models folder:
